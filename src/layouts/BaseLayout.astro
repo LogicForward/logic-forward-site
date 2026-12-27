@@ -1,0 +1,7 @@
+---
+import '../styles/global.css';
+const { title = 'Logic Forward | Practical AI for Small Business', description = 'Practical AI guidance for small business owners.' } = Astro.props;
+---
+<!doctype html><html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="description" content={description}/><meta name="theme-color" content="#fbfaff"/><title>{title}</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"/></head><body>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="/">LOGIC<span>FORWARD</span></a><nav class="nav-links" aria-label="Main navigation"><a href="/blog/">Blog</a><a href="/free-resources/">Free Resources</a><a href="/products/">Products</a><a href="/about/">About</a><a class="nav-cta" href="/free-resources/">Get the free prompts</a></nav></div></header>
+<main><slot/></main><footer class="site-footer"><div class="wrap footer-inner"><a class="brand" href="/">LOGIC<span>FORWARD</span></a><nav class="footer-links"><a href="/about/">About</a><a href="/contact/">Contact</a><a href="/privacy-policy/">Privacy Policy</a><a href="/affiliate-disclosure/">Affiliate Disclosure</a></nav><span class="small">© {new Date().getFullYear()} Logic Forward</span></div></footer></body></html>
